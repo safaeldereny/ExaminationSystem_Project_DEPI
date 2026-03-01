@@ -7,11 +7,11 @@ using System.Threading.Tasks;
 
     namespace ExaminationSystem.Enums
     {
-        enum ExamMode
-        {
-            Queued,
-            Starting,
-            Finished
-        }
+    public enum ExamMode
+    {
+        Queued,
+        Starting,
+        Finished
     }
+}
     

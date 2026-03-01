@@ -8,9 +8,9 @@ namespace ExaminationSystem
     {
         public string Header { get; set; }
         public string Body { get; set; }
-        public int Marks { get; set; } 
-        public AnswerList Answers { get; set; } 
-        public int StudentAnswerId { get; set; } 
+        public int Marks { get; set; }
+        public AnswerList Answers { get; set; }
+        public int StudentAnswerId { get; set; }
 
         public Question(string header, string body, int marks)
         {
